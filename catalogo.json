@@ -1,5 +1,5 @@
 {
-  "ultima": 2,
+  "ultima": 3,
   "mods": {
     "nascar/2024": {
       "versao": 1,
@@ -8,6 +8,10 @@
     "indy/2024": {
       "versao": 1,
       "sha": "a7558a28e394fd652df8803fb4df4c96e5d8609ab777febbef09e29bdb291d85"
+    },
+    "f1/2023": {
+      "versao": 1,
+      "sha": "d15612bf72fb9d469ea0eefdd5d5ce2cc89a4a2a60cdc421954d33c1eb97a2dc"
     }
   }
 }

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "alfaromeo",
+    "nome": "Alfa Romeo F1 Team",
+    "apelido": "Alfa Romeo",
+    "sede": "Hinwil, Suíça",
+    "fundacao": 2020,
+    "orcamento": 55,
+    "motor": "Ferrari",
+    "reputacao": 60,
+    "saldoFinanceiro": 55,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Alfa Romeo.svg",
+      "bandeiraSede": "/resource/Bandeira Suica.svg",
+      "bandeiraMotor": "/resource/Bandeira Italia.svg",
+      "logoMotor": "/resource/Logo Ferrari.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Valtteri Bottas",
+      "Guanyu Zhou",
+      "Théo Pourchaire"
+    ],
+    "pais": "Suica",
+    "logo": "Equipe F1 Alfa Romeo.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "redbull",
+    "nome": "Red Bull Racing",
+    "apelido": "Red Bull",
+    "sede": "Milton Keynes, UK",
+    "fundacao": 2005,
+    "orcamento": 145,
+    "motor": "Honda RBPT",
+    "reputacao": 99,
+    "saldoFinanceiro": 145,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 RBR.svg",
+      "bandeiraSede": "/resource/Bandeira Austria.svg",
+      "bandeiraMotor": "/resource/Bandeira Japao.svg",
+      "logoMotor": "/resource/Logo Honda.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Max Verstappen",
+      "Sergio Perez",
+      "Zane Maloney",
+      "Sebastien Buemi"
+    ],
+    "pais": "Austria",
+    "logo": "Equipe F1 RBR.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "alpine",
+    "nome": "Alpine",
+    "apelido": "Alpine",
+    "sede": "Enstone, UK",
+    "fundacao": 2021,
+    "orcamento": 100,
+    "motor": "Renault",
+    "reputacao": 78,
+    "saldoFinanceiro": 100,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Alpine.svg",
+      "bandeiraSede": "/resource/Bandeira Franca.svg",
+      "bandeiraMotor": "/resource/Bandeira Franca.svg",
+      "logoMotor": "/resource/Logo Renault.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Esteban Ocon",
+      "Pierre Gasly",
+      "Jack Doohan"
+    ],
+    "pais": "Franca",
+    "logo": "Equipe F1 Alpine.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "ferrari",
+    "nome": "Scuderia Ferrari",
+    "apelido": "Ferrari",
+    "sede": "Maranello, Itália",
+    "fundacao": 1929,
+    "orcamento": 140,
+    "motor": "Ferrari",
+    "reputacao": 96,
+    "saldoFinanceiro": 140,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Ferrari.svg",
+      "bandeiraSede": "/resource/Bandeira Italia.svg",
+      "bandeiraMotor": "/resource/Bandeira Italia.svg",
+      "logoMotor": "/resource/Logo Ferrari.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Charles Leclerc",
+      "Carlos Sainz Jr",
+      "Robert Shwartzman",
+      "Antonio Giovinazzi"
+    ],
+    "pais": "Italia",
+    "logo": "Equipe F1 Ferrari.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "williams",
+    "nome": "Williams",
+    "apelido": "Williams",
+    "sede": "Grove, UK",
+    "fundacao": 1977,
+    "orcamento": 50,
+    "motor": "Mercedes",
+    "reputacao": 55,
+    "saldoFinanceiro": 50,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Williams.svg",
+      "bandeiraSede": "/resource/Bandeira Reino Unido.svg",
+      "bandeiraMotor": "/resource/Bandeira Alemanha.svg",
+      "logoMotor": "/resource/Logo Mercedes.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Alexander Albon",
+      "Logan Sargeant"
+    ],
+    "pais": "Reino Unido",
+    "logo": "Equipe F1 Williams.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "alphatauri",
+    "nome": "Scuderia AlphaTauri",
+    "apelido": "AlphaTauri",
+    "sede": "Faença, Itália",
+    "fundacao": 2020,
+    "orcamento": 60,
+    "motor": "Honda RBPT",
+    "reputacao": 65,
+    "saldoFinanceiro": 60,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Alpha Tauri.svg",
+      "bandeiraSede": "/resource/Bandeira Italia.svg",
+      "bandeiraMotor": "/resource/Bandeira Japao.svg",
+      "logoMotor": "/resource/Logo Honda.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Yuki Tsunoda",
+      "Daniel Ricciardo",
+      "Liam Lawson"
+    ],
+    "pais": "Italia",
+    "logo": "Equipe F1 Alpha Tauri.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "astonmartin",
+    "nome": "Aston Martin",
+    "apelido": "Aston Martin",
+    "sede": "Silverstone, UK",
+    "fundacao": 2021,
+    "orcamento": 105,
+    "motor": "Mercedes",
+    "reputacao": 82,
+    "saldoFinanceiro": 105,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Aston Martin.svg",
+      "bandeiraSede": "/resource/Bandeira Reino Unido.svg",
+      "bandeiraMotor": "/resource/Bandeira Alemanha.svg",
+      "logoMotor": "/resource/Logo Mercedes.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Fernando Alonso",
+      "Lance Stroll",
+      "Felipe Drugovich",
+      "Stoffel Vandoorne"
+    ],
+    "pais": "Reino Unido",
+    "logo": "Equipe F1 Aston Martin.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "haas",
+    "nome": "Haas F1 Team",
+    "apelido": "Haas",
+    "sede": "Kannapolis, EUA",
+    "fundacao": 2016,
+    "orcamento": 45,
+    "motor": "Ferrari",
+    "reputacao": 50,
+    "saldoFinanceiro": 45,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Haas.svg",
+      "bandeiraSede": "/resource/Bandeira EUA.svg",
+      "bandeiraMotor": "/resource/Bandeira Italia.svg",
+      "logoMotor": "/resource/Logo Ferrari.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Nico Hulkenberg",
+      "Kevin Magnussen",
+      "Pietro Fittipaldi"
+    ],
+    "pais": "EUA",
+    "logo": "Equipe F1 Haas.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "mclaren",
+    "nome": "McLaren",
+    "apelido": "McLaren",
+    "sede": "Woking, UK",
+    "fundacao": 1963,
+    "orcamento": 115,
+    "motor": "Mercedes",
+    "reputacao": 88,
+    "saldoFinanceiro": 115,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 McLaren.svg",
+      "bandeiraSede": "/resource/Bandeira Reino Unido.svg",
+      "bandeiraMotor": "/resource/Bandeira Alemanha.svg",
+      "logoMotor": "/resource/Logo Mercedes.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Lando Norris",
+      "Oscar Piastri",
+      "Alex Palou",
+      "Mick Schumacher"
+    ],
+    "pais": "Reino Unido",
+    "logo": "Equipe F1 McLaren.svg",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "mercedes",
+    "nome": "Mercedes",
+    "apelido": "Mercedes",
+    "sede": "Brackley, UK",
+    "fundacao": 1954,
+    "orcamento": 130,
+    "motor": "Mercedes",
+    "reputacao": 92,
+    "saldoFinanceiro": 130,
+    "arquivos": {
+      "logo": "/resource/Equipe F1 Mercedes.svg",
+      "bandeiraSede": "/resource/Bandeira Alemanha.svg",
+      "bandeiraMotor": "/resource/Bandeira Alemanha.svg",
+      "logoMotor": "/resource/Logo Mercedes.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Lewis Hamilton",
+      "George Russell"
+    ],
+    "pais": "Alemanha",
+    "logo": "Equipe F1 Mercedes.svg",
+    "numeroTitulares": 2
+  }
+]
