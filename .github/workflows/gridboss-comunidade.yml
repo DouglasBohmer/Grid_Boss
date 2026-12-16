@@ -2,7 +2,7 @@ name: GridBoss · Comunidade
 on:
   workflow_dispatch:
   schedule:
-    - cron: '3-59/5 * * * *'
+    - cron: '*/5 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/gridboss-comunidade.yml']
@@ -15,11 +15,11 @@ concurrency:
 
 jobs:
   sincronizar:
-    if: github.repository == 'DouglasBohmer/Grid_Boss'
+    if: github.repository == 'DouglasBohmer/Grid_Boss' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Importar revisões públicas verificadas na branch de mods
+      - name: Importar revisões públicas verificadas na main
         shell: python
         env:
           GH_TOKEN: ${{ github.token }}
@@ -28,7 +28,7 @@ jobs:
 
           site = "https://gridboss.workspace-de-3933.chatgpt.site/api/"
           repo = "https://github.com/DouglasBohmer/Grid_Boss.git"
-          branch = "gridboss-comunidade"
+          branch = "main"
           ref = "refs/heads/" + branch
           token = os.environ.pop("GH_TOKEN")
 
@@ -39,7 +39,8 @@ jobs:
                   env.update(GIT_CONFIG_COUNT="1",
                              GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",
                              GIT_CONFIG_VALUE_0="AUTHORIZATION: basic " + b64)
-              return subprocess.check_output(["git", *args], input=data, env=env).strip()
+              out = subprocess.check_output(["git", *args], input=data, env=env)
+              return out if args[0] == "show" else out.strip()
 
           def get(path, limit=8500000):
               req = urllib.request.Request(site + path, headers={
@@ -61,48 +62,91 @@ jobs:
           def encode(data):
               return (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode()
 
+          # Caminhos dos pacotes anteriores ao catálogo. Demais temporadas usam o ID permanente.
+          folders = {
+              "f1/2023": "F1/f1_2023",
+              "f1/2024": "F1/f1_2024",
+              "indy/2024": "Indy/indy_2024",
+              "nascar/2024": "Nascar/nascar_2024",
+          }
+
+          def write_package(key, entry, raw):
+              if hashlib.sha256(raw).hexdigest() != entry["sha"]:
+                  raise ValueError("Integridade inválida")
+              m = json.loads(raw)
+              if m["chave"] + "/" + str(m["ano"]) != key:
+                  raise ValueError("Categoria divergente")
+              entry["pasta"] = folders.get(key, "mods/" + key)
+              folder = entry["pasta"] + "/"
+              put(folder + "pacote.json", raw)
+              for filename, field in (("manifest", "manifest"), ("regras", "rules"), ("motores", "motores"),
+                                      ("patrocinadores", "ofertas"), ("equipes", "equipes"),
+                                      ("calendario", "calendario"), ("recursos", "recursos")):
+                  put(folder + filename + ".json", encode(m[field]))
+              # Manter a divisão histórica, sem ressuscitar pilotos removidos ou em duplicidade.
+              pilots = m["drivers"]
+              extra = folder + "pilotos_extra.json"
+              if git("ls-tree", head, "--", extra):
+                  def names(path):
+                      return {p["nome"].strip().casefold() for p in json.loads(git("show", head + ":" + path))}
+                  reserve = names(extra) - names(folder + "pilotos.json")
+                  is_extra = lambda p: p["nome"].strip().casefold() in reserve
+                  put(extra, encode([p for p in pilots if is_extra(p)]))
+                  pilots = [p for p in pilots if not is_extra(p)]
+              put(folder + "pilotos.json", encode(pilots))
+
+          def save(index, parent, title, second=None):
+              put("catalogo.json", encode(index))
+              parents = ["-p", parent] + (["-p", second] if second else [])
+              return git("commit-tree", git("write-tree").decode(), *parents, "-m", title).decode()
+
           git("init", "-q")
           git("config", "user.name", "github-actions[bot]")
           git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-          parent = []
-          index = {"ultima": 0, "mods": {}}
-          if git("ls-remote", "--heads", repo, ref, auth=True):
-              git("fetch", "--depth=1", "--no-tags", repo, ref, auth=True)
-              git("read-tree", "FETCH_HEAD")
-              parent = ["-p", "FETCH_HEAD"]
-              index = json.loads(git("show", "FETCH_HEAD:catalogo.json"))
-          rows = json.loads(get("fila?apos=" + str(int(index["ultima"])), 100000))["revisoes"]
-          if not isinstance(rows, list) or len(rows) > 10:
-              raise ValueError("Lote inválido")
-          for row in rows:
-              slug, year, rev, sha, seq = (row[k] for k in ("id", "ano", "versao", "sha", "seq"))
-              if not (re.fullmatch("[a-z0-9][a-z0-9-]{0,59}", slug) and type(year) is int and 1000 <= year <= 9999
-                      and type(rev) is int and rev > 0 and type(seq) is int and seq > index["ultima"]
-                      and re.fullmatch("[a-f0-9]{64}", sha)):
-                  raise ValueError("Identificador inválido")
-              key = slug + "/" + str(year)
-              if rev != index["mods"].get(key, {}).get("versao", 0) + 1:
-                  raise ValueError("Revisão fora de ordem")
-              raw = get("pacotes/" + sha)
-              if hashlib.sha256(raw).hexdigest() != sha:
-                  raise ValueError("Integridade inválida")
-              m = json.loads(raw)
-              if m["chave"] != slug or m["ano"] != year:
-                  raise ValueError("Categoria divergente")
-              folder = "mods/" + key + "/"
-              put(folder + "pacote.json", raw)
-              for filename, field in (("manifest", "manifest"), ("regras", "rules"), ("motores", "motores"),
-                                      ("patrocinadores", "ofertas"), ("equipes", "equipes"), ("pilotos", "drivers"),
-                                      ("calendario", "calendario"), ("recursos", "recursos")):
-                  put(folder + filename + ".json", encode(m[field]))
-              index["mods"][key] = {"versao": rev, "sha": sha}
-              index["ultima"] = seq
-              put("catalogo.json", encode(index))
-              commit = git("commit-tree", git("write-tree").decode(), *parent, "-m", f"GridBoss {key} · v{rev}").decode()
-              parent = ["-p", commit]
-          if not parent:
-              put("catalogo.json", encode(index))
-              commit = git("commit-tree", git("write-tree").decode(), "-m", "Catálogo da Comunidade GridBoss").decode()
-          if rows or not parent:
-              git("push", repo, commit + ":" + ref, auth=True)
-          print(len(rows), "revisões sincronizadas")
+          git("fetch", "--no-tags", repo, ref, auth=True)
+          base = head = git("rev-parse", "FETCH_HEAD").decode()
+          git("read-tree", head)
+          old_ref = "refs/heads/gridboss-comunidade"
+          legacy = "b32b3d4f8dc7361ea22f108a45f4b9b0ce4464b4"
+          if not git("ls-tree", head, "--", "catalogo.json"):
+              git("fetch", "--no-tags", repo, old_ref, auth=True)
+              if git("rev-parse", "FETCH_HEAD").decode() != legacy:
+                  raise ValueError("A branch anterior mudou. Revise a migração.")
+              index = json.loads(git("show", legacy + ":catalogo.json"))
+              if set(index["mods"]) != set(folders):
+                  raise ValueError("Confira as pastas históricas")
+              for key, entry in index["mods"].items():
+                  raw = git("show", legacy + ":mods/" + key + "/pacote.json")
+                  write_package(key, entry, raw)
+              head = save(index, head, "Unificar o histórico dos mods e publicar as quatro temporadas na main", legacy)
+          else:
+              index = json.loads(git("show", head + ":catalogo.json"))
+          total = 0
+          # Ler lotes adicionais inclusive quando uma publicação chegou durante a execução.
+          for _ in range(10):
+              rows = json.loads(get("fila?apos=" + str(int(index["ultima"])), 100000))["revisoes"]
+              if not isinstance(rows, list) or len(rows) > 10:
+                  raise ValueError("Lote inválido")
+              if not rows:
+                  break
+              for row in rows:
+                  slug, year, rev, sha, seq = (row[k] for k in ("id", "ano", "versao", "sha", "seq"))
+                  if not (re.fullmatch("[a-z0-9][a-z0-9-]{0,59}", slug) and type(year) is int and 1000 <= year <= 9999
+                          and type(rev) is int and rev > 0 and type(seq) is int and seq > index["ultima"]
+                          and re.fullmatch("[a-f0-9]{64}", sha)):
+                      raise ValueError("Identificador inválido")
+                  key = slug + "/" + str(year)
+                  if rev != index["mods"].get(key, {}).get("versao", 0) + 1:
+                      raise ValueError("Revisão fora de ordem")
+                  entry = {"versao": rev, "sha": sha}
+                  write_package(key, entry, get("pacotes/" + sha + "?origem=fila"))
+                  index["mods"][key] = entry
+                  index["ultima"] = seq
+                  head = save(index, head, f"GridBoss {key} · v{rev}")
+                  total += 1
+              # Um push normal recusa conflitos com alterações concorrentes na main.
+              git("push", repo, head + ":" + ref, auth=True)
+              base = head
+          if base != head:
+              git("push", repo, head + ":" + ref, auth=True)
+          print(total, "revisões sincronizadas. Última sequência:", index["ultima"])
