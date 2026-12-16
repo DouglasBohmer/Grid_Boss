@@ -17,7 +17,7 @@
     "habilidadeRua": 96,
     "habilidadeMisto": 99,
     "habilidadeOval": 60,
-    "equipe": "Red Bull Racing",
+    "equipe": "Oracle Red Bull Racing",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -40,7 +40,7 @@
     "habilidadeRua": 93,
     "habilidadeMisto": 87,
     "habilidadeOval": 55,
-    "equipe": "Red Bull Racing",
+    "equipe": "Oracle Red Bull Racing",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -63,7 +63,7 @@
     "habilidadeRua": 89,
     "habilidadeMisto": 94,
     "habilidadeOval": 50,
-    "equipe": "Mercedes",
+    "equipe": "Mercedes-AMG Petronas F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -86,7 +86,7 @@
     "habilidadeRua": 87,
     "habilidadeMisto": 91,
     "habilidadeOval": 50,
-    "equipe": "Mercedes",
+    "equipe": "Mercedes-AMG Petronas F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -155,7 +155,7 @@
     "habilidadeRua": 88,
     "habilidadeMisto": 91,
     "habilidadeOval": 50,
-    "equipe": "McLaren",
+    "equipe": "McLaren F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -178,7 +178,7 @@
     "habilidadeRua": 88,
     "habilidadeMisto": 86,
     "habilidadeOval": 50,
-    "equipe": "McLaren",
+    "equipe": "McLaren F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -201,7 +201,7 @@
     "habilidadeRua": 91,
     "habilidadeMisto": 94,
     "habilidadeOval": 65,
-    "equipe": "Aston Martin",
+    "equipe": "Aston Martin Aramco Cognizant F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -224,7 +224,7 @@
     "habilidadeRua": 74,
     "habilidadeMisto": 78,
     "habilidadeOval": 45,
-    "equipe": "Aston Martin",
+    "equipe": "Aston Martin Aramco Cognizant F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -247,7 +247,7 @@
     "habilidadeRua": 79,
     "habilidadeMisto": 84,
     "habilidadeOval": 50,
-    "equipe": "Alpine",
+    "equipe": "BWT Alpine F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -270,7 +270,7 @@
     "habilidadeRua": 81,
     "habilidadeMisto": 83,
     "habilidadeOval": 50,
-    "equipe": "Alpine",
+    "equipe": "BWT Alpine F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -293,7 +293,7 @@
     "habilidadeRua": 79,
     "habilidadeMisto": 85,
     "habilidadeOval": 50,
-    "equipe": "Williams",
+    "equipe": "Williams Racing",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -316,7 +316,7 @@
     "habilidadeRua": 72,
     "habilidadeMisto": 70,
     "habilidadeOval": 60,
-    "equipe": "Williams",
+    "equipe": "Williams Racing",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -385,7 +385,7 @@
     "habilidadeRua": 79,
     "habilidadeMisto": 82,
     "habilidadeOval": 50,
-    "equipe": "Alfa Romeo F1 Team",
+    "equipe": "Alfa Romeo F1 Team Stake",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -408,7 +408,7 @@
     "habilidadeRua": 74,
     "habilidadeMisto": 77,
     "habilidadeOval": 45,
-    "equipe": "Alfa Romeo F1 Team",
+    "equipe": "Alfa Romeo F1 Team Stake",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -431,7 +431,7 @@
     "habilidadeRua": 79,
     "habilidadeMisto": 81,
     "habilidadeOval": 50,
-    "equipe": "Haas F1 Team",
+    "equipe": "MoneyGram Haas F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -454,7 +454,7 @@
     "habilidadeRua": 78,
     "habilidadeMisto": 79,
     "habilidadeOval": 50,
-    "equipe": "Haas F1 Team",
+    "equipe": "MoneyGram Haas F1 Team",
     "funcao": "Titular",
     "status": "Igual",
     "arquivos": {}
@@ -477,7 +477,7 @@
     "habilidadeRua": 68,
     "habilidadeMisto": 68,
     "habilidadeOval": 40,
-    "equipe": "Red Bull Racing",
+    "equipe": "Oracle Red Bull Racing",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -500,7 +500,7 @@
     "habilidadeRua": 83,
     "habilidadeMisto": 74,
     "habilidadeOval": 50,
-    "equipe": "Alfa Romeo F1 Team",
+    "equipe": "Alfa Romeo F1 Team Stake",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -546,7 +546,7 @@
     "habilidadeRua": 68,
     "habilidadeMisto": 71,
     "habilidadeOval": 40,
-    "equipe": "Alpine",
+    "equipe": "BWT Alpine F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -638,7 +638,7 @@
     "habilidadeRua": 74,
     "habilidadeMisto": 75,
     "habilidadeOval": 40,
-    "equipe": "Aston Martin",
+    "equipe": "Aston Martin Aramco Cognizant F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -661,7 +661,7 @@
     "habilidadeRua": 84,
     "habilidadeMisto": 79,
     "habilidadeOval": 50,
-    "equipe": "Aston Martin",
+    "equipe": "Aston Martin Aramco Cognizant F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -684,7 +684,7 @@
     "habilidadeRua": 74,
     "habilidadeMisto": 72,
     "habilidadeOval": 60,
-    "equipe": "Haas F1 Team",
+    "equipe": "MoneyGram Haas F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -707,7 +707,7 @@
     "habilidadeRua": 77,
     "habilidadeMisto": 79,
     "habilidadeOval": 85,
-    "equipe": "McLaren",
+    "equipe": "McLaren F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -730,7 +730,7 @@
     "habilidadeRua": 71,
     "habilidadeMisto": 75,
     "habilidadeOval": 50,
-    "equipe": "McLaren",
+    "equipe": "McLaren F1 Team",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}
@@ -776,7 +776,7 @@
     "habilidadeRua": 80,
     "habilidadeMisto": 79,
     "habilidadeOval": 55,
-    "equipe": "Red Bull Racing",
+    "equipe": "Oracle Red Bull Racing",
     "funcao": "Reserva",
     "status": "Igual",
     "arquivos": {}

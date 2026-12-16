@@ -1,7 +1,7 @@
 [
   {
     "id": "alfaromeo",
-    "nome": "Alfa Romeo F1 Team",
+    "nome": "Alfa Romeo F1 Team Stake",
     "apelido": "Alfa Romeo",
     "sede": "Hinwil, Suíça",
     "fundacao": 2020,
@@ -26,8 +26,8 @@
   },
   {
     "id": "redbull",
-    "nome": "Red Bull Racing",
-    "apelido": "Red Bull",
+    "nome": "Oracle Red Bull Racing",
+    "apelido": "Red Bull Racing",
     "sede": "Milton Keynes, UK",
     "fundacao": 2005,
     "orcamento": 145,
@@ -52,7 +52,7 @@
   },
   {
     "id": "alpine",
-    "nome": "Alpine",
+    "nome": "BWT Alpine F1 Team",
     "apelido": "Alpine",
     "sede": "Enstone, UK",
     "fundacao": 2021,
@@ -103,7 +103,7 @@
   },
   {
     "id": "williams",
-    "nome": "Williams",
+    "nome": "Williams Racing",
     "apelido": "Williams",
     "sede": "Grove, UK",
     "fundacao": 1977,
@@ -152,7 +152,7 @@
   },
   {
     "id": "astonmartin",
-    "nome": "Aston Martin",
+    "nome": "Aston Martin Aramco Cognizant F1 Team",
     "apelido": "Aston Martin",
     "sede": "Silverstone, UK",
     "fundacao": 2021,
@@ -178,7 +178,7 @@
   },
   {
     "id": "haas",
-    "nome": "Haas F1 Team",
+    "nome": "MoneyGram Haas F1 Team",
     "apelido": "Haas",
     "sede": "Kannapolis, EUA",
     "fundacao": 2016,
@@ -203,7 +203,7 @@
   },
   {
     "id": "mclaren",
-    "nome": "McLaren",
+    "nome": "McLaren F1 Team",
     "apelido": "McLaren",
     "sede": "Woking, UK",
     "fundacao": 1963,
@@ -229,7 +229,7 @@
   },
   {
     "id": "mercedes",
-    "nome": "Mercedes",
+    "nome": "Mercedes-AMG Petronas F1 Team",
     "apelido": "Mercedes",
     "sede": "Brackley, UK",
     "fundacao": 1954,
