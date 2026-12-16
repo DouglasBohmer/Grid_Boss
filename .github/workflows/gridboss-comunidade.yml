@@ -103,8 +103,8 @@ jobs:
           git("init", "-q")
           git("config", "user.name", "github-actions[bot]")
           git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-          git("fetch", "--no-tags", repo, ref, auth=True)
-          base = head = git("rev-parse", "FETCH_HEAD").decode()
+          git("fetch", "--depth=1", "--no-tags", repo, ref, auth=True)
+          head = git("rev-parse", "FETCH_HEAD").decode()
           git("read-tree", head)
           index = json.loads(git("show", head + ":catalogo.json"))
           total = 0
@@ -132,16 +132,4 @@ jobs:
                   total += 1
               # Um push normal recusa conflitos com alterações concorrentes na main.
               git("push", repo, head + ":" + ref, auth=True)
-              base = head
-          if base != head:
-              git("push", repo, head + ":" + ref, auth=True)
           print(total, "revisões sincronizadas. Última sequência:", index["ultima"])
-          old_ref = "refs/heads/gridboss-comunidade"
-          legacy = "b32b3d4f8dc7361ea22f108a45f4b9b0ce4464b4"
-          current = git("ls-remote", "--heads", repo, old_ref, auth=True)
-          if current:
-              if current.split()[0].decode() != legacy:
-                  raise ValueError("A branch anterior mudou. Preservando ambas.")
-              git("merge-base", "--is-ancestor", legacy, head)
-              git("push", "--force-with-lease=" + old_ref + ":" + legacy, repo, ":" + old_ref, auth=True)
-              print("Histórico preservado na main. Referência anterior removida.")
