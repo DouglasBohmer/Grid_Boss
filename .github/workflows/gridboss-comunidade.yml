@@ -106,21 +106,7 @@ jobs:
           git("fetch", "--no-tags", repo, ref, auth=True)
           base = head = git("rev-parse", "FETCH_HEAD").decode()
           git("read-tree", head)
-          old_ref = "refs/heads/gridboss-comunidade"
-          legacy = "b32b3d4f8dc7361ea22f108a45f4b9b0ce4464b4"
-          if not git("ls-tree", head, "--", "catalogo.json"):
-              git("fetch", "--no-tags", repo, old_ref, auth=True)
-              if git("rev-parse", "FETCH_HEAD").decode() != legacy:
-                  raise ValueError("A branch anterior mudou. Revise a migração.")
-              index = json.loads(git("show", legacy + ":catalogo.json"))
-              if set(index["mods"]) != set(folders):
-                  raise ValueError("Confira as pastas históricas")
-              for key, entry in index["mods"].items():
-                  raw = git("show", legacy + ":mods/" + key + "/pacote.json")
-                  write_package(key, entry, raw)
-              head = save(index, head, "Unificar o histórico dos mods e publicar as quatro temporadas na main", legacy)
-          else:
-              index = json.loads(git("show", head + ":catalogo.json"))
+          index = json.loads(git("show", head + ":catalogo.json"))
           total = 0
           # Ler lotes adicionais inclusive quando uma publicação chegou durante a execução.
           for _ in range(10):
@@ -150,3 +136,12 @@ jobs:
           if base != head:
               git("push", repo, head + ":" + ref, auth=True)
           print(total, "revisões sincronizadas. Última sequência:", index["ultima"])
+          old_ref = "refs/heads/gridboss-comunidade"
+          legacy = "b32b3d4f8dc7361ea22f108a45f4b9b0ce4464b4"
+          current = git("ls-remote", "--heads", repo, old_ref, auth=True)
+          if current:
+              if current.split()[0].decode() != legacy:
+                  raise ValueError("A branch anterior mudou. Preservando ambas.")
+              git("merge-base", "--is-ancestor", legacy, head)
+              git("push", "--force-with-lease=" + old_ref + ":" + legacy, repo, ":" + old_ref, auth=True)
+              print("Histórico preservado na main. Referência anterior removida.")
