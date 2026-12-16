@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Chevrolet",
+    "nome": "Chevrolet R07",
+    "potencia": 10,
+    "dirigibilidade": 10,
+    "durabilidade": 9,
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Chevrolet.svg",
+      "bandeira": "/resource/Bandeira Estados Unidos.svg"
+    },
+    "pais": "Estados Unidos",
+    "logo": "Logo Chevrolet.svg"
+  },
+  {
+    "id": "Ford",
+    "nome": "Ford FR9 EFI",
+    "potencia": 10,
+    "dirigibilidade": 9,
+    "durabilidade": 10,
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Ford.svg",
+      "bandeira": "/resource/Bandeira Estados Unidos.svg"
+    },
+    "pais": "Estados Unidos",
+    "logo": "Logo Ford.svg"
+  },
+  {
+    "id": "Toyota",
+    "nome": "Toyota TRD V8",
+    "potencia": 9,
+    "dirigibilidade": 10,
+    "durabilidade": 10,
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Toyota.svg",
+      "bandeira": "/resource/Bandeira Japao.svg"
+    },
+    "pais": "Japao",
+    "logo": "Logo Toyota.svg"
+  }
+]

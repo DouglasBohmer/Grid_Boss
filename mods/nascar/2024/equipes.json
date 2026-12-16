@@ -1,0 +1,369 @@
+[
+  {
+    "id": "hendrick",
+    "nome": "Hendrick Motorsports",
+    "apelido": "Hendrick",
+    "sede": "Charlotte, NC",
+    "fundacao": 1984,
+    "orcamento": 40,
+    "motor": "Chevrolet",
+    "reputacao": 98,
+    "saldoFinanceiro": 40,
+    "arquivos": {
+      "logo": "/resource/NascarHendrick.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Kyle Larson",
+      "Chase Elliott",
+      "William Byron",
+      "Alex Bowman"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarHendrick.png",
+    "numeroTitulares": 4
+  },
+  {
+    "id": "jgr",
+    "nome": "Joe Gibbs Racing",
+    "apelido": "Gibbs",
+    "sede": "Huntersville, NC",
+    "fundacao": 1992,
+    "orcamento": 38,
+    "motor": "Toyota",
+    "reputacao": 95,
+    "saldoFinanceiro": 38,
+    "arquivos": {
+      "logo": "/resource/NascarJoeGibbs.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Japao.svg",
+      "logoMotor": "/resource/Logo Toyota.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Denny Hamlin",
+      "Martin Truex Jr",
+      "Christopher Bell",
+      "Ty Gibbs"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarJoeGibbs.png",
+    "numeroTitulares": 4
+  },
+  {
+    "id": "penske_nascar",
+    "nome": "Team Penske",
+    "apelido": "Penske",
+    "sede": "Mooresville, NC",
+    "fundacao": 1966,
+    "orcamento": 35,
+    "motor": "Ford",
+    "reputacao": 95,
+    "saldoFinanceiro": 35,
+    "arquivos": {
+      "logo": "/resource/Equipe Indy Penske.svg",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Joey Logano",
+      "Ryan Blaney",
+      "Austin Cindric"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "Equipe Indy Penske.svg",
+    "numeroTitulares": 3
+  },
+  {
+    "id": "23xi",
+    "nome": "23XI Racing",
+    "apelido": "23XI",
+    "sede": "Mooresville, NC",
+    "fundacao": 2020,
+    "orcamento": 20,
+    "motor": "Toyota",
+    "reputacao": 85,
+    "saldoFinanceiro": 20,
+    "arquivos": {
+      "logo": "/resource/Nascar23XI.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Japao.svg",
+      "logoMotor": "/resource/Logo Toyota.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Tyler Reddick",
+      "Bubba Wallace"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "Nascar23XI.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "trackhouse",
+    "nome": "Trackhouse Racing",
+    "apelido": "Trackhouse",
+    "sede": "Concord, NC",
+    "fundacao": 2020,
+    "orcamento": 22,
+    "motor": "Chevrolet",
+    "reputacao": 85,
+    "saldoFinanceiro": 22,
+    "arquivos": {
+      "logo": "/resource/NascarTrackhouse.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Ross Chastain",
+      "Daniel Suarez",
+      "Shane van Gisbergen"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarTrackhouse.png",
+    "numeroTitulares": 3
+  },
+  {
+    "id": "rfk",
+    "nome": "RFK Racing",
+    "apelido": "RFK",
+    "sede": "Concord, NC",
+    "fundacao": 1988,
+    "orcamento": 25,
+    "motor": "Ford",
+    "reputacao": 88,
+    "saldoFinanceiro": 25,
+    "arquivos": {
+      "logo": "/resource/NascarRFK.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Brad Keselowski",
+      "Chris Buescher"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarRFK.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "rcr",
+    "nome": "Richard Childress Racing",
+    "apelido": "RCR",
+    "sede": "Welcome, NC",
+    "fundacao": 1969,
+    "orcamento": 28,
+    "motor": "Chevrolet",
+    "reputacao": 82,
+    "saldoFinanceiro": 28,
+    "arquivos": {
+      "logo": "/resource/NascarRCR.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Kyle Busch",
+      "Austin Dillon"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarRCR.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "stewarthaas",
+    "nome": "Stewart-Haas Racing",
+    "apelido": "Stewart-Haas",
+    "sede": "Kannapolis, NC",
+    "fundacao": 2002,
+    "orcamento": 25,
+    "motor": "Ford",
+    "reputacao": 75,
+    "saldoFinanceiro": 25,
+    "arquivos": {
+      "logo": "/resource/NascarStewartHaas.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Chase Briscoe",
+      "Josh Berry",
+      "Noah Gragson",
+      "Ryan Preece"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarStewartHaas.png",
+    "numeroTitulares": 4
+  },
+  {
+    "id": "spire",
+    "nome": "Spire Motorsports",
+    "apelido": "Spire",
+    "sede": "Mooresville, NC",
+    "fundacao": 2018,
+    "orcamento": 15,
+    "motor": "Chevrolet",
+    "reputacao": 60,
+    "saldoFinanceiro": 15,
+    "arquivos": {
+      "logo": "/resource/NascarSpire.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Corey LaJoie",
+      "Zane Smith",
+      "Carson Hocevar"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarSpire.png",
+    "numeroTitulares": 3
+  },
+  {
+    "id": "frontrow",
+    "nome": "Front Row Motorsports",
+    "apelido": "Front Row",
+    "sede": "Mooresville, NC",
+    "fundacao": 2004,
+    "orcamento": 18,
+    "motor": "Ford",
+    "reputacao": 70,
+    "saldoFinanceiro": 18,
+    "arquivos": {
+      "logo": "/resource/NascarFrontRow.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Michael McDowell",
+      "Todd Gilliland"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarFrontRow.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "legacy",
+    "nome": "Legacy Motor Club",
+    "apelido": "Legacy",
+    "sede": "Statesville, NC",
+    "fundacao": 2021,
+    "orcamento": 20,
+    "motor": "Toyota",
+    "reputacao": 65,
+    "saldoFinanceiro": 20,
+    "arquivos": {
+      "logo": "/resource/NascarLegacy.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Japao.svg",
+      "logoMotor": "/resource/Logo Toyota.svg"
+    },
+    "pilotosContratadosIDs": [
+      "John Hunter Nemechek",
+      "Jimmie Johnson"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarLegacy.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "jtg",
+    "nome": "JTG Daugherty Racing",
+    "apelido": "JTG",
+    "sede": "Harrisburg, NC",
+    "fundacao": 1995,
+    "orcamento": 12,
+    "motor": "Chevrolet",
+    "reputacao": 60,
+    "saldoFinanceiro": 12,
+    "arquivos": {
+      "logo": "/resource/NascarJTG.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Ricky Stenhouse Jr"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarJTG.png",
+    "numeroTitulares": 1
+  },
+  {
+    "id": "wood",
+    "nome": "Wood Brothers Racing",
+    "apelido": "Wood Brothers",
+    "sede": "Mooresville, NC",
+    "fundacao": 1950,
+    "orcamento": 15,
+    "motor": "Ford",
+    "reputacao": 65,
+    "saldoFinanceiro": 15,
+    "arquivos": {
+      "logo": "/resource/NascarWoodBrothers.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Harrison Burton"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarWoodBrothers.png",
+    "numeroTitulares": 1
+  },
+  {
+    "id": "kaulig",
+    "nome": "Kaulig Racing",
+    "apelido": "Kaulig",
+    "sede": "Welcome, NC",
+    "fundacao": 2016,
+    "orcamento": 18,
+    "motor": "Chevrolet",
+    "reputacao": 60,
+    "saldoFinanceiro": 18,
+    "arquivos": {
+      "logo": "/resource/NascarKaulig.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Chevrolet.svg"
+    },
+    "pilotosContratadosIDs": [
+      "AJ Allmendinger",
+      "Daniel Hemric"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarKaulig.png",
+    "numeroTitulares": 2
+  },
+  {
+    "id": "rickware",
+    "nome": "Rick Ware Racing",
+    "apelido": "Rick Ware",
+    "sede": "Concord, NC",
+    "fundacao": 1998,
+    "orcamento": 10,
+    "motor": "Ford",
+    "reputacao": 50,
+    "saldoFinanceiro": 10,
+    "arquivos": {
+      "logo": "/resource/NascarRickWare.png",
+      "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
+      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
+      "logoMotor": "/resource/Logo Ford.svg"
+    },
+    "pilotosContratadosIDs": [
+      "Justin Haley",
+      "Kaz Grala"
+    ],
+    "pais": "Estados Unidos",
+    "logo": "NascarRickWare.png",
+    "numeroTitulares": 2
+  }
+]
