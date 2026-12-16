@@ -1,24 +1,30 @@
 [
   {
     "rodada": 1,
+    "idCircuito": "daytona",
     "nome": "Daytona",
     "etapa": "Daytona 500",
     "pais": "EUA",
     "tipo": "SUPERSPEEDWAY",
     "qtdVoltas": 200,
-    "comprimentoKm": 4.000,
-    "tempoBase": 47.0,
+    "comprimentoKm": 4,
+    "tempoBase": 47,
     "dificuldadeUltrapassagem": 20,
     "relevanciaMotor": 0.98,
     "relevanciaAerodinamica": 0.02,
     "fatorDesgastePneu": 0.8,
     "fatorConsumoCombustivel": 1.5,
-    "chanceSafetyCar": 90.0,
-    "tempoPerdidoPitLane": 28.0,
+    "chanceSafetyCar": 90,
+    "tempoPerdidoPitLane": 28,
     "arquivos": {
       "traçado": "/resource/Circuito Daytona.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "local": "Daytona Beach",
+    "inauguracao": 1959,
+    "tracado": "daytona.svg",
+    "foto": "daytona.jpg",
+    "fonte": "© OpenStreetMap contributors · ODbL 1.0 / USGS · 1999 · Wikimedia Commons · Domínio público nos EUA · https://commons.wikimedia.org/wiki/File:DaytonaInternationalSpeedwayAerial.jpg"
   },
   {
     "rodada": 2,
@@ -27,19 +33,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 260,
-    "comprimentoKm": 2.500,
+    "comprimentoKm": 2.5,
     "tempoBase": 30.5,
     "dificuldadeUltrapassagem": 30,
     "relevanciaMotor": 0.95,
     "relevanciaAerodinamica": 0.05,
-    "fatorDesgastePneu": 1.0,
+    "fatorDesgastePneu": 1,
     "fatorConsumoCombustivel": 1.3,
-    "chanceSafetyCar": 75.0,
-    "tempoPerdidoPitLane": 24.0,
+    "chanceSafetyCar": 75,
+    "tempoPerdidoPitLane": 24,
     "arquivos": {
       "traçado": "/resource/Circuito Atlanta.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 3,
@@ -48,19 +57,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.410,
+    "comprimentoKm": 2.41,
     "tempoBase": 30.8,
     "dificuldadeUltrapassagem": 50,
     "relevanciaMotor": 0.85,
     "relevanciaAerodinamica": 0.15,
     "fatorDesgastePneu": 1.3,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Las Vegas Speedway.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 4,
@@ -69,19 +81,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 312,
-    "comprimentoKm": 1.640,
-    "tempoBase": 28.0,
+    "comprimentoKm": 1.64,
+    "tempoBase": 28,
     "dificuldadeUltrapassagem": 65,
-    "relevanciaMotor": 0.70,
-    "relevanciaAerodinamica": 0.30,
+    "relevanciaMotor": 0.7,
+    "relevanciaAerodinamica": 0.3,
     "fatorDesgastePneu": 1.6,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 21.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 21,
     "arquivos": {
       "traçado": "/resource/Circuito Phoenix.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 5,
@@ -90,19 +105,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 500,
-    "comprimentoKm": 0.850,
-    "tempoBase": 16.0,
+    "comprimentoKm": 0.85,
+    "tempoBase": 16,
     "dificuldadeUltrapassagem": 85,
-    "relevanciaMotor": 0.60,
-    "relevanciaAerodinamica": 0.40,
-    "fatorDesgastePneu": 2.0,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 85.0,
-    "tempoPerdidoPitLane": 18.0,
+    "relevanciaMotor": 0.6,
+    "relevanciaAerodinamica": 0.4,
+    "fatorDesgastePneu": 2,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 85,
+    "tempoPerdidoPitLane": 18,
     "arquivos": {
       "traçado": "/resource/Circuito Bristol.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 6,
@@ -111,19 +129,22 @@
     "pais": "EUA",
     "tipo": "MISTO_PERMANENTE",
     "qtdVoltas": 68,
-    "comprimentoKm": 5.510,
-    "tempoBase": 133.0,
+    "comprimentoKm": 5.51,
+    "tempoBase": 133,
     "dificuldadeUltrapassagem": 45,
-    "relevanciaMotor": 0.50,
-    "relevanciaAerodinamica": 0.50,
+    "relevanciaMotor": 0.5,
+    "relevanciaAerodinamica": 0.5,
     "fatorDesgastePneu": 1.4,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 35.0,
-    "tempoPerdidoPitLane": 25.0,
+    "chanceSafetyCar": 35,
+    "tempoPerdidoPitLane": 25,
     "arquivos": {
       "traçado": "/resource/Circuito Austin.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 7,
@@ -132,19 +153,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 400,
-    "comprimentoKm": 1.200,
+    "comprimentoKm": 1.2,
     "tempoBase": 23.5,
     "dificuldadeUltrapassagem": 70,
     "relevanciaMotor": 0.65,
     "relevanciaAerodinamica": 0.35,
     "fatorDesgastePneu": 1.8,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 65.0,
-    "tempoPerdidoPitLane": 20.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 65,
+    "tempoPerdidoPitLane": 20,
     "arquivos": {
       "traçado": "/resource/Circuito Richmond.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 8,
@@ -153,19 +177,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 500,
-    "comprimentoKm": 0.850,
+    "comprimentoKm": 0.85,
     "tempoBase": 20.5,
     "dificuldadeUltrapassagem": 85,
     "relevanciaMotor": 0.55,
     "relevanciaAerodinamica": 0.45,
-    "fatorDesgastePneu": 2.0,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 80.0,
-    "tempoPerdidoPitLane": 18.0,
+    "fatorDesgastePneu": 2,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 80,
+    "tempoPerdidoPitLane": 18,
     "arquivos": {
       "traçado": "/resource/Circuito Martinsville.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 9,
@@ -174,19 +201,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.410,
+    "comprimentoKm": 2.41,
     "tempoBase": 29.5,
     "dificuldadeUltrapassagem": 55,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.5,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Texas.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 10,
@@ -195,19 +225,22 @@
     "pais": "EUA",
     "tipo": "SUPERSPEEDWAY",
     "qtdVoltas": 188,
-    "comprimentoKm": 4.000,
-    "tempoBase": 48.0,
+    "comprimentoKm": 4,
+    "tempoBase": 48,
     "dificuldadeUltrapassagem": 25,
     "relevanciaMotor": 0.98,
     "relevanciaAerodinamica": 0.02,
     "fatorDesgastePneu": 0.8,
     "fatorConsumoCombustivel": 1.4,
-    "chanceSafetyCar": 95.0,
-    "tempoPerdidoPitLane": 28.0,
+    "chanceSafetyCar": 95,
+    "tempoPerdidoPitLane": 28,
     "arquivos": {
       "traçado": "/resource/Circuito Talladega.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 11,
@@ -216,19 +249,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 400,
-    "comprimentoKm": 1.660,
-    "tempoBase": 23.0,
+    "comprimentoKm": 1.66,
+    "tempoBase": 23,
     "dificuldadeUltrapassagem": 60,
     "relevanciaMotor": 0.75,
     "relevanciaAerodinamica": 0.25,
     "fatorDesgastePneu": 1.5,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 50.0,
-    "tempoPerdidoPitLane": 21.0,
+    "chanceSafetyCar": 50,
+    "tempoPerdidoPitLane": 21,
     "arquivos": {
       "traçado": "/resource/Circuito Dover.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 12,
@@ -237,19 +273,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.410,
-    "tempoBase": 31.0,
+    "comprimentoKm": 2.41,
+    "tempoBase": 31,
     "dificuldadeUltrapassagem": 55,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.4,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Kansas.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 13,
@@ -258,19 +297,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 293,
-    "comprimentoKm": 2.190,
-    "tempoBase": 30.0,
+    "comprimentoKm": 2.19,
+    "tempoBase": 30,
     "dificuldadeUltrapassagem": 75,
-    "relevanciaMotor": 0.70,
-    "relevanciaAerodinamica": 0.30,
-    "fatorDesgastePneu": 2.0,
+    "relevanciaMotor": 0.7,
+    "relevanciaAerodinamica": 0.3,
+    "fatorDesgastePneu": 2,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 65.0,
-    "tempoPerdidoPitLane": 23.0,
+    "chanceSafetyCar": 65,
+    "tempoPerdidoPitLane": 23,
     "arquivos": {
       "traçado": "/resource/Circuito Darlington.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 14,
@@ -279,19 +321,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 400,
-    "comprimentoKm": 2.410,
+    "comprimentoKm": 2.41,
     "tempoBase": 30.2,
     "dificuldadeUltrapassagem": 55,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.5,
     "fatorConsumoCombustivel": 1.3,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Charlotte.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 15,
@@ -300,19 +345,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 240,
-    "comprimentoKm": 2.000,
+    "comprimentoKm": 2,
     "tempoBase": 33.5,
     "dificuldadeUltrapassagem": 65,
-    "relevanciaMotor": 0.70,
-    "relevanciaAerodinamica": 0.30,
+    "relevanciaMotor": 0.7,
+    "relevanciaAerodinamica": 0.3,
     "fatorDesgastePneu": 1.3,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 20.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 20,
     "arquivos": {
       "traçado": "/resource/Circuito Gateway Nascar.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 16,
@@ -321,19 +369,22 @@
     "pais": "EUA",
     "tipo": "MISTO_PERMANENTE",
     "qtdVoltas": 110,
-    "comprimentoKm": 3.200,
-    "tempoBase": 79.0,
+    "comprimentoKm": 3.2,
+    "tempoBase": 79,
     "dificuldadeUltrapassagem": 70,
     "relevanciaMotor": 0.45,
     "relevanciaAerodinamica": 0.55,
     "fatorDesgastePneu": 1.6,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 30.0,
-    "tempoPerdidoPitLane": 24.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 30,
+    "tempoPerdidoPitLane": 24,
     "arquivos": {
       "traçado": "/resource/Circuito Sonoma.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 17,
@@ -342,19 +393,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 350,
-    "comprimentoKm": 1.430,
-    "tempoBase": 24.0,
+    "comprimentoKm": 1.43,
+    "tempoBase": 24,
     "dificuldadeUltrapassagem": 75,
     "relevanciaMotor": 0.75,
     "relevanciaAerodinamica": 0.25,
     "fatorDesgastePneu": 1.8,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 19.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 19,
     "arquivos": {
       "traçado": "/resource/Circuito Iowa.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 18,
@@ -363,19 +417,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 301,
-    "comprimentoKm": 1.700,
-    "tempoBase": 31.0,
+    "comprimentoKm": 1.7,
+    "tempoBase": 31,
     "dificuldadeUltrapassagem": 80,
-    "relevanciaMotor": 0.60,
-    "relevanciaAerodinamica": 0.40,
+    "relevanciaMotor": 0.6,
+    "relevanciaAerodinamica": 0.4,
     "fatorDesgastePneu": 1.5,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 65.0,
-    "tempoPerdidoPitLane": 20.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 65,
+    "tempoPerdidoPitLane": 20,
     "arquivos": {
       "traçado": "/resource/Circuito New Hampshire.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 19,
@@ -384,19 +441,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 300,
-    "comprimentoKm": 2.410,
-    "tempoBase": 31.0,
+    "comprimentoKm": 2.41,
+    "tempoBase": 31,
     "dificuldadeUltrapassagem": 60,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.4,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Nashville.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 20,
@@ -406,18 +466,21 @@
     "tipo": "RUA_TEMPORARIO",
     "qtdVoltas": 75,
     "comprimentoKm": 3.541,
-    "tempoBase": 89.0,
+    "tempoBase": 89,
     "dificuldadeUltrapassagem": 85,
-    "relevanciaMotor": 0.40,
-    "relevanciaAerodinamica": 0.60,
+    "relevanciaMotor": 0.4,
+    "relevanciaAerodinamica": 0.6,
     "fatorDesgastePneu": 1.3,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 75.0,
-    "tempoPerdidoPitLane": 25.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 75,
+    "tempoPerdidoPitLane": 25,
     "arquivos": {
       "traçado": "/resource/Circuito Chicago Street.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 21,
@@ -426,40 +489,49 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 160,
-    "comprimentoKm": 4.020,
-    "tempoBase": 54.0,
+    "comprimentoKm": 4.02,
+    "tempoBase": 54,
     "dificuldadeUltrapassagem": 40,
-    "relevanciaMotor": 0.90,
-    "relevanciaAerodinamica": 0.10,
+    "relevanciaMotor": 0.9,
+    "relevanciaAerodinamica": 0.1,
     "fatorDesgastePneu": 1.1,
     "fatorConsumoCombustivel": 1.4,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 28.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 28,
     "arquivos": {
       "traçado": "/resource/Circuito Pocono.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 22,
+    "idCircuito": "ims",
     "nome": "Indianapolis",
     "etapa": "Brickyard 400",
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 160,
-    "comprimentoKm": 4.000,
-    "tempoBase": 51.0,
+    "comprimentoKm": 4,
+    "tempoBase": 51,
     "dificuldadeUltrapassagem": 45,
     "relevanciaMotor": 0.95,
     "relevanciaAerodinamica": 0.05,
     "fatorDesgastePneu": 1.3,
     "fatorConsumoCombustivel": 1.5,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 25.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 25,
     "arquivos": {
       "traçado": "/resource/Circuito Indy500.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "local": "Indianápolis",
+    "inauguracao": 1909,
+    "tracado": "ims.svg",
+    "foto": "indianapolis.jpg",
+    "fonte": "© OpenStreetMap contributors · ODbL 1.0 / tpsdave · 2016 · Wikimedia Commons · CC0 · https://commons.wikimedia.org/wiki/File:Indianapolis-motor-speedway-1848561.jpg"
   },
   {
     "rodada": 23,
@@ -468,19 +540,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 400,
-    "comprimentoKm": 1.200,
+    "comprimentoKm": 1.2,
     "tempoBase": 23.5,
     "dificuldadeUltrapassagem": 70,
     "relevanciaMotor": 0.65,
     "relevanciaAerodinamica": 0.35,
     "fatorDesgastePneu": 1.7,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 20.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 20,
     "arquivos": {
       "traçado": "/resource/Circuito Richmond.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 24,
@@ -489,40 +564,49 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 200,
-    "comprimentoKm": 3.220,
-    "tempoBase": 38.0,
+    "comprimentoKm": 3.22,
+    "tempoBase": 38,
     "dificuldadeUltrapassagem": 40,
-    "relevanciaMotor": 0.90,
-    "relevanciaAerodinamica": 0.10,
+    "relevanciaMotor": 0.9,
+    "relevanciaAerodinamica": 0.1,
     "fatorDesgastePneu": 1.2,
     "fatorConsumoCombustivel": 1.3,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 24.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 24,
     "arquivos": {
       "traçado": "/resource/Circuito Michigan.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 25,
+    "idCircuito": "daytona",
     "nome": "Daytona",
     "etapa": "Coke Zero Sugar 400",
     "pais": "EUA",
     "tipo": "SUPERSPEEDWAY",
     "qtdVoltas": 160,
-    "comprimentoKm": 4.000,
-    "tempoBase": 47.0,
+    "comprimentoKm": 4,
+    "tempoBase": 47,
     "dificuldadeUltrapassagem": 20,
     "relevanciaMotor": 0.98,
     "relevanciaAerodinamica": 0.02,
     "fatorDesgastePneu": 0.8,
     "fatorConsumoCombustivel": 1.4,
-    "chanceSafetyCar": 90.0,
-    "tempoPerdidoPitLane": 28.0,
+    "chanceSafetyCar": 90,
+    "tempoPerdidoPitLane": 28,
     "arquivos": {
       "traçado": "/resource/Circuito Daytona.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "local": "Daytona Beach",
+    "inauguracao": 1959,
+    "tracado": "daytona.svg",
+    "foto": "daytona.jpg",
+    "fonte": "© OpenStreetMap contributors · ODbL 1.0 / USGS · 1999 · Wikimedia Commons · Domínio público nos EUA · https://commons.wikimedia.org/wiki/File:DaytonaInternationalSpeedwayAerial.jpg"
   },
   {
     "rodada": 26,
@@ -531,19 +615,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 367,
-    "comprimentoKm": 2.190,
-    "tempoBase": 30.0,
+    "comprimentoKm": 2.19,
+    "tempoBase": 30,
     "dificuldadeUltrapassagem": 80,
-    "relevanciaMotor": 0.70,
-    "relevanciaAerodinamica": 0.30,
+    "relevanciaMotor": 0.7,
+    "relevanciaAerodinamica": 0.3,
     "fatorDesgastePneu": 2.2,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 70.0,
-    "tempoPerdidoPitLane": 23.0,
+    "chanceSafetyCar": 70,
+    "tempoPerdidoPitLane": 23,
     "arquivos": {
       "traçado": "/resource/Circuito Darlington.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 27,
@@ -552,19 +639,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 260,
-    "comprimentoKm": 2.500,
+    "comprimentoKm": 2.5,
     "tempoBase": 30.5,
     "dificuldadeUltrapassagem": 30,
     "relevanciaMotor": 0.95,
     "relevanciaAerodinamica": 0.05,
-    "fatorDesgastePneu": 1.0,
+    "fatorDesgastePneu": 1,
     "fatorConsumoCombustivel": 1.3,
-    "chanceSafetyCar": 75.0,
-    "tempoPerdidoPitLane": 24.0,
+    "chanceSafetyCar": 75,
+    "tempoPerdidoPitLane": 24,
     "arquivos": {
       "traçado": "/resource/Circuito Atlanta.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 28,
@@ -573,19 +663,22 @@
     "pais": "EUA",
     "tipo": "MISTO_PERMANENTE",
     "qtdVoltas": 90,
-    "comprimentoKm": 3.940,
-    "tempoBase": 73.0,
+    "comprimentoKm": 3.94,
+    "tempoBase": 73,
     "dificuldadeUltrapassagem": 60,
-    "relevanciaMotor": 0.60,
-    "relevanciaAerodinamica": 0.40,
+    "relevanciaMotor": 0.6,
+    "relevanciaAerodinamica": 0.4,
     "fatorDesgastePneu": 1.4,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 40.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 40,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Watkins Glen.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 29,
@@ -594,19 +687,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 500,
-    "comprimentoKm": 0.850,
-    "tempoBase": 16.0,
+    "comprimentoKm": 0.85,
+    "tempoBase": 16,
     "dificuldadeUltrapassagem": 90,
-    "relevanciaMotor": 0.60,
-    "relevanciaAerodinamica": 0.40,
+    "relevanciaMotor": 0.6,
+    "relevanciaAerodinamica": 0.4,
     "fatorDesgastePneu": 1.9,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 85.0,
-    "tempoPerdidoPitLane": 18.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 85,
+    "tempoPerdidoPitLane": 18,
     "arquivos": {
       "traçado": "/resource/Circuito Bristol.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 30,
@@ -615,19 +711,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.410,
-    "tempoBase": 31.0,
+    "comprimentoKm": 2.41,
+    "tempoBase": 31,
     "dificuldadeUltrapassagem": 55,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.4,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Kansas.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 31,
@@ -636,19 +735,22 @@
     "pais": "EUA",
     "tipo": "SUPERSPEEDWAY",
     "qtdVoltas": 188,
-    "comprimentoKm": 4.000,
-    "tempoBase": 48.0,
+    "comprimentoKm": 4,
+    "tempoBase": 48,
     "dificuldadeUltrapassagem": 25,
     "relevanciaMotor": 0.98,
     "relevanciaAerodinamica": 0.02,
     "fatorDesgastePneu": 0.8,
     "fatorConsumoCombustivel": 1.4,
-    "chanceSafetyCar": 95.0,
-    "tempoPerdidoPitLane": 28.0,
+    "chanceSafetyCar": 95,
+    "tempoPerdidoPitLane": 28,
     "arquivos": {
       "traçado": "/resource/Circuito Talladega.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 32,
@@ -657,19 +759,22 @@
     "pais": "EUA",
     "tipo": "ROVAL",
     "qtdVoltas": 109,
-    "comprimentoKm": 3.660,
-    "tempoBase": 83.0,
+    "comprimentoKm": 3.66,
+    "tempoBase": 83,
     "dificuldadeUltrapassagem": 65,
     "relevanciaMotor": 0.55,
     "relevanciaAerodinamica": 0.45,
     "fatorDesgastePneu": 1.5,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 50.0,
-    "tempoPerdidoPitLane": 23.0,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 50,
+    "tempoPerdidoPitLane": 23,
     "arquivos": {
       "traçado": "/resource/Circuito Charlotte Roval.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 33,
@@ -678,19 +783,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.410,
+    "comprimentoKm": 2.41,
     "tempoBase": 30.8,
     "dificuldadeUltrapassagem": 50,
     "relevanciaMotor": 0.85,
     "relevanciaAerodinamica": 0.15,
     "fatorDesgastePneu": 1.3,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Las Vegas Speedway.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 34,
@@ -699,19 +807,22 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 267,
-    "comprimentoKm": 2.420,
-    "tempoBase": 33.0,
+    "comprimentoKm": 2.42,
+    "tempoBase": 33,
     "dificuldadeUltrapassagem": 55,
-    "relevanciaMotor": 0.80,
-    "relevanciaAerodinamica": 0.20,
+    "relevanciaMotor": 0.8,
+    "relevanciaAerodinamica": 0.2,
     "fatorDesgastePneu": 1.6,
     "fatorConsumoCombustivel": 1.2,
-    "chanceSafetyCar": 55.0,
-    "tempoPerdidoPitLane": 22.0,
+    "chanceSafetyCar": 55,
+    "tempoPerdidoPitLane": 22,
     "arquivos": {
       "traçado": "/resource/Circuito Homested Miami.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 35,
@@ -720,19 +831,22 @@
     "pais": "EUA",
     "tipo": "OVAL_CURTO",
     "qtdVoltas": 500,
-    "comprimentoKm": 0.850,
+    "comprimentoKm": 0.85,
     "tempoBase": 20.5,
     "dificuldadeUltrapassagem": 85,
     "relevanciaMotor": 0.55,
     "relevanciaAerodinamica": 0.45,
-    "fatorDesgastePneu": 2.0,
-    "fatorConsumoCombustivel": 1.0,
-    "chanceSafetyCar": 80.0,
-    "tempoPerdidoPitLane": 18.0,
+    "fatorDesgastePneu": 2,
+    "fatorConsumoCombustivel": 1,
+    "chanceSafetyCar": 80,
+    "tempoPerdidoPitLane": 18,
     "arquivos": {
       "traçado": "/resource/Circuito Martinsville.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   },
   {
     "rodada": 36,
@@ -741,18 +855,21 @@
     "pais": "EUA",
     "tipo": "OVAL_SPEEDWAY",
     "qtdVoltas": 312,
-    "comprimentoKm": 1.640,
-    "tempoBase": 28.0,
+    "comprimentoKm": 1.64,
+    "tempoBase": 28,
     "dificuldadeUltrapassagem": 65,
-    "relevanciaMotor": 0.70,
-    "relevanciaAerodinamica": 0.30,
+    "relevanciaMotor": 0.7,
+    "relevanciaAerodinamica": 0.3,
     "fatorDesgastePneu": 1.6,
     "fatorConsumoCombustivel": 1.1,
-    "chanceSafetyCar": 60.0,
-    "tempoPerdidoPitLane": 21.0,
+    "chanceSafetyCar": 60,
+    "tempoPerdidoPitLane": 21,
     "arquivos": {
       "traçado": "/resource/Circuito Phoenix.svg",
-      "bandeira": "/resource/Bandeira Estados Unidos.svg"
-    }
+      "bandeira": "/resource/Bandeira EUA.svg"
+    },
+    "tracado": "",
+    "foto": "",
+    "fonte": ""
   }
 ]

@@ -5,11 +5,13 @@
     "potencia": 9,
     "dirigibilidade": 8,
     "durabilidade": 8,
-    "preco": 18.0,
+    "preco": 18,
     "arquivos": {
       "logo": "/resource/Logo Honda.svg",
       "bandeira": "/resource/Bandeira Japao.svg"
-    }
+    },
+    "pais": "Japao",
+    "logo": "Logo Honda.svg"
   },
   {
     "id": "Ferrari",
@@ -17,11 +19,13 @@
     "potencia": 9,
     "dirigibilidade": 7,
     "durabilidade": 8,
-    "preco": 16.0,
+    "preco": 16,
     "arquivos": {
       "logo": "/resource/Logo Ferrari.svg",
       "bandeira": "/resource/Bandeira Italia.svg"
-    }
+    },
+    "pais": "Italia",
+    "logo": "Logo Ferrari.svg"
   },
   {
     "id": "Mercedes",
@@ -33,7 +37,9 @@
     "arquivos": {
       "logo": "/resource/Logo Mercedes.svg",
       "bandeira": "/resource/Bandeira Alemanha.svg"
-    }
+    },
+    "pais": "Alemanha",
+    "logo": "Logo Mercedes.svg"
   },
   {
     "id": "Renault",
@@ -45,6 +51,8 @@
     "arquivos": {
       "logo": "/resource/Logo Renault.svg",
       "bandeira": "/resource/Bandeira Franca.svg"
-    }
+    },
+    "pais": "Franca",
+    "logo": "Logo Renault.svg"
   }
 ]
