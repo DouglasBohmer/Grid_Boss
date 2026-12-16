@@ -1,0 +1,30 @@
+[
+  {
+    "id": "Chevrolet",
+    "nome": "Chevrolet V6 Twin-Turbo",
+    "potencia": 10,
+    "dirigibilidade": 8,
+    "durabilidade": 8,
+    "preco": 8,
+    "arquivos": {
+      "logo": "/resource/Logo Chevrolet.svg",
+      "bandeira": "/resource/Bandeira Estados Unidos.svg"
+    },
+    "pais": "Estados Unidos",
+    "logo": "Logo Chevrolet.svg"
+  },
+  {
+    "id": "Honda",
+    "nome": "Honda HI24TT V6",
+    "potencia": 8,
+    "dirigibilidade": 10,
+    "durabilidade": 8,
+    "preco": 8,
+    "arquivos": {
+      "logo": "/resource/Logo Honda.svg",
+      "bandeira": "/resource/Bandeira Japao.svg"
+    },
+    "pais": "Japao",
+    "logo": "Logo Honda.svg"
+  }
+]
