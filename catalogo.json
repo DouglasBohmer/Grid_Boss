@@ -1,5 +1,5 @@
 {
-  "ultima": 5,
+  "ultima": 6,
   "mods": {
     "nascar/2024": {
       "versao": 1,
@@ -17,8 +17,8 @@
       "pasta": "F1/f1_2023"
     },
     "f1/2024": {
-      "versao": 2,
-      "sha": "b015fa8fc7d1a1d4c634a00bf3a8f62310a5b3d973c3be3c9db10dd5f1533e19",
+      "versao": 3,
+      "sha": "d64919b952eed47e2c11116c44eadd69e3c3a0a1beed07504b6810eac4b0b3ab",
       "pasta": "F1/f1_2024"
     }
   }
