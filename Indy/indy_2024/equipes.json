@@ -157,7 +157,7 @@
   {
     "id": "edcarpenter",
     "nome": "Ed Carpenter Racing",
-    "apelido": "Carpenter",
+    "apelido": "Ed Carpenter",
     "sede": "Indianápolis, Indiana",
     "fundacao": 2012,
     "orcamento": 8,
@@ -229,7 +229,7 @@
   {
     "id": "foyt",
     "nome": "A. J. Foyt Racing",
-    "apelido": "Foyt",
+    "apelido": "A. J. Foyt",
     "sede": "Waller, Texas",
     "fundacao": 1965,
     "orcamento": 11,
@@ -253,7 +253,7 @@
   {
     "id": "dreyer",
     "nome": "Dreyer & Reinbold Racing / Cusick Motorsports",
-    "apelido": "Dreyer & Reinbold",
+    "apelido": "D&R",
     "sede": "Carmel, Indiana",
     "fundacao": 1999,
     "orcamento": 12,
@@ -273,28 +273,5 @@
     "pais": "EUA",
     "logo": "Equipe_Indy_Dreyer.png",
     "numeroTitulares": 2
-  },
-  {
-    "id": "abel",
-    "nome": "Abel Motorsports",
-    "apelido": "Abel",
-    "sede": "Indianápolis, Indiana",
-    "fundacao": 1972,
-    "orcamento": 12,
-    "motor": "Chevrolet",
-    "reputacao": 40,
-    "saldoFinanceiro": 12,
-    "arquivos": {
-      "logo": "/resource/Equipe_Indy_Abel.png",
-      "bandeiraSede": "/resource/Bandeira EUA.svg",
-      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
-      "logoMotor": "/resource/Logo Chevrolet.svg"
-    },
-    "pilotosContratadosIDs": [
-      "Richard Chad 'RC' Enerson"
-    ],
-    "pais": "EUA",
-    "logo": "Equipe_Indy_Abel.png",
-    "numeroTitulares": 1
   }
 ]
