@@ -42,7 +42,11 @@ jobs:
               return subprocess.check_output(["git", *args], input=data, env=env).strip()
 
           def get(path, limit=8500000):
-              with urllib.request.urlopen(site + path, timeout=30) as res:
+              req = urllib.request.Request(site + path, headers={
+                  "User-Agent": "GridBoss-Community-Sync/1.0 (+https://github.com/DouglasBohmer/Grid_Boss)",
+                  "Accept": "application/json",
+              })
+              with urllib.request.urlopen(req, timeout=30) as res:
                   if not res.headers.get_content_type() == "application/json":
                       raise ValueError("API indisponível")
                   body = res.read(limit + 1)
