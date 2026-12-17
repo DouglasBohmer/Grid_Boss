@@ -26,7 +26,7 @@ jobs:
         run: |
           import base64, hashlib, json, os, re, subprocess, urllib.request
 
-          site = "https://gridboss.workspace-de-3933.chatgpt.site/api/"
+          site = "https://gridboss-jogo.effortlessfancy2.chatgpt.site/api/"
           repo = "https://github.com/DouglasBohmer/Grid_Boss.git"
           branch = "main"
           ref = "refs/heads/" + branch
