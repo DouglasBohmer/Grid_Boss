@@ -22,7 +22,8 @@
     ],
     "pais": "Suica",
     "logo": "Equipe F1 Alfa Romeo.svg",
-    "numeroTitulares": 2
+    "numeroTitulares": 2,
+    "idCarreira": "stake"
   },
   {
     "id": "redbull",
@@ -148,7 +149,8 @@
     ],
     "pais": "Italia",
     "logo": "Equipe F1 Alpha Tauri.svg",
-    "numeroTitulares": 2
+    "numeroTitulares": 2,
+    "idCarreira": "racingbulls"
   },
   {
     "id": "astonmartin",
