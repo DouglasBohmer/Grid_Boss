@@ -1,0 +1,25 @@
+{
+  "ultima": 10,
+  "mods": {
+    "nascar/2024": {
+      "versao": 2,
+      "sha": "0e08698febc74e237287602fc1d77597e2b8fe44646338eb130a11e493260d56",
+      "pasta": "Nascar/nascar_2024"
+    },
+    "indy/2024": {
+      "versao": 2,
+      "sha": "e50cc5cc73c2eeea6c4ec927501246d720e2dd828fb88b70b9486f3c7cdb00ab",
+      "pasta": "Indy/indy_2024"
+    },
+    "f1/2023": {
+      "versao": 3,
+      "sha": "29011ccc0928e711afc1918e742494460e9cbee5365b57850b9c8a332ab646dd",
+      "pasta": "F1/f1_2023"
+    },
+    "f1/2024": {
+      "versao": 3,
+      "sha": "d64919b952eed47e2c11116c44eadd69e3c3a0a1beed07504b6810eac4b0b3ab",
+      "pasta": "F1/f1_2024"
+    }
+  }
+}

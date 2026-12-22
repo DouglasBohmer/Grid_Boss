@@ -5,10 +5,10 @@
     "apelido": "Penske",
     "sede": "Mooresville, Carolina do Norte",
     "fundacao": 1966,
-    "orcamento": 35.0,
+    "orcamento": 35,
     "motor": "Chevrolet",
     "reputacao": 95,
-    "saldoFinanceiro": 35.0,
+    "saldoFinanceiro": 35,
     "arquivos": {
       "logo": "/resource/Equipe Indy Penske.svg",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -19,7 +19,10 @@
       "Josef Newgarden",
       "Scott McLaughlin",
       "Will Power"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe Indy Penske.svg",
+    "numeroTitulares": 3
   },
   {
     "id": "ganassi",
@@ -27,10 +30,10 @@
     "apelido": "Ganassi",
     "sede": "Indianápolis, Indiana",
     "fundacao": 1990,
-    "orcamento": 32.0,
+    "orcamento": 32,
     "motor": "Honda",
     "reputacao": 95,
-    "saldoFinanceiro": 32.0,
+    "saldoFinanceiro": 32,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Chip Ganassi.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -43,7 +46,10 @@
       "Marcus Armstrong",
       "Linus Lundqvist",
       "Kyffin Simpson"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Chip Ganassi.png",
+    "numeroTitulares": 5
   },
   {
     "id": "andretti",
@@ -51,10 +57,10 @@
     "apelido": "Andretti",
     "sede": "Fishers, Indiana",
     "fundacao": 1993,
-    "orcamento": 35.0,
+    "orcamento": 35,
     "motor": "Honda",
     "reputacao": 88,
-    "saldoFinanceiro": 35.0,
+    "saldoFinanceiro": 35,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Andretti.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -66,7 +72,10 @@
       "Kyle Kirkwood",
       "Marcus Ericsson",
       "Marco Andretti"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Andretti.png",
+    "numeroTitulares": 4
   },
   {
     "id": "mclaren_indy",
@@ -74,10 +83,10 @@
     "apelido": "McLaren",
     "sede": "Indianápolis, Indiana",
     "fundacao": 2001,
-    "orcamento": 25.0,
+    "orcamento": 25,
     "motor": "Chevrolet",
     "reputacao": 85,
-    "saldoFinanceiro": 25.0,
+    "saldoFinanceiro": 25,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Arrow McLaren.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -89,7 +98,10 @@
       "Alexander Rossi",
       "David Malukas",
       "Kyle Larson"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Arrow McLaren.png",
+    "numeroTitulares": 4
   },
   {
     "id": "rahal",
@@ -97,10 +109,10 @@
     "apelido": "RLL",
     "sede": "Brownsburg, Indiana",
     "fundacao": 1992,
-    "orcamento": 12.0,
+    "orcamento": 12,
     "motor": "Honda",
     "reputacao": 75,
-    "saldoFinanceiro": 12.0,
+    "saldoFinanceiro": 12,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Rahal.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -112,7 +124,10 @@
       "Christian Lundgaard",
       "Pietro Fittipaldi",
       "Takuma Sato"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Rahal.png",
+    "numeroTitulares": 4
   },
   {
     "id": "meyer",
@@ -120,10 +135,10 @@
     "apelido": "Meyer Shank",
     "sede": "Pataskala, Ohio",
     "fundacao": 2017,
-    "orcamento": 10.0,
+    "orcamento": 10,
     "motor": "Honda",
     "reputacao": 70,
-    "saldoFinanceiro": 10.0,
+    "saldoFinanceiro": 10,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Meyer Shank.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -134,18 +149,21 @@
       "Felix Rosenqvist",
       "Tom Blomqvist",
       "Helio Castroneves"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Meyer Shank.png",
+    "numeroTitulares": 3
   },
   {
     "id": "edcarpenter",
     "nome": "Ed Carpenter Racing",
-    "apelido": "Carpenter",
+    "apelido": "Ed Carpenter",
     "sede": "Indianápolis, Indiana",
     "fundacao": 2012,
-    "orcamento": 8.0,
+    "orcamento": 8,
     "motor": "Chevrolet",
     "reputacao": 60,
-    "saldoFinanceiro": 8.0,
+    "saldoFinanceiro": 8,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_EdCarpterRacing.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -155,7 +173,10 @@
     "pilotosContratadosIDs": [
       "Rinus VeeKay",
       "Ed Carpenter"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_EdCarpterRacing.png",
+    "numeroTitulares": 2
   },
   {
     "id": "juncos",
@@ -176,7 +197,10 @@
     "pilotosContratadosIDs": [
       "Romain Grosjean",
       "Agustin Canapino"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Juncos.png",
+    "numeroTitulares": 2
   },
   {
     "id": "dalecoyne",
@@ -184,10 +208,10 @@
     "apelido": "Dale Coyne",
     "sede": "Plainfield, Illinois",
     "fundacao": 1984,
-    "orcamento": 10.0,
+    "orcamento": 10,
     "motor": "Honda",
     "reputacao": 50,
-    "saldoFinanceiro": 10.0,
+    "saldoFinanceiro": 10,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Dale Coyne.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -197,18 +221,21 @@
     "pilotosContratadosIDs": [
       "Jack Harvey",
       "Colin Braun"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Dale Coyne.png",
+    "numeroTitulares": 2
   },
   {
     "id": "foyt",
     "nome": "A. J. Foyt Racing",
-    "apelido": "Foyt",
+    "apelido": "A. J. Foyt",
     "sede": "Waller, Texas",
     "fundacao": 1965,
-    "orcamento": 11.0,
+    "orcamento": 11,
     "motor": "Chevrolet",
     "reputacao": 55,
-    "saldoFinanceiro": 11.0,
+    "saldoFinanceiro": 11,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_AJ Foyt.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -218,18 +245,21 @@
     "pilotosContratadosIDs": [
       "Santino Ferrucci",
       "Sting Ray Robb"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_AJ Foyt.png",
+    "numeroTitulares": 2
   },
   {
     "id": "dreyer",
     "nome": "Dreyer & Reinbold Racing / Cusick Motorsports",
-    "apelido": "Dreyer & Reinbold",
+    "apelido": "D&R",
     "sede": "Carmel, Indiana",
     "fundacao": 1999,
-    "orcamento": 12.0,
+    "orcamento": 12,
     "motor": "Chevrolet",
     "reputacao": 50,
-    "saldoFinanceiro": 12.0,
+    "saldoFinanceiro": 12,
     "arquivos": {
       "logo": "/resource/Equipe_Indy_Dreyer.png",
       "bandeiraSede": "/resource/Bandeira EUA.svg",
@@ -239,26 +269,9 @@
     "pilotosContratadosIDs": [
       "Ryan Hunter-Reay",
       "Conor Daly"
-    ]
-  },
-  {
-    "id": "abel",
-    "nome": "Abel Motorsports",
-    "apelido": "Abel",
-    "sede": "Indianápolis, Indiana",
-    "fundacao": 1972,
-    "orcamento": 12.0,
-    "motor": "Chevrolet",
-    "reputacao": 40,
-    "saldoFinanceiro": 12.0,
-    "arquivos": {
-      "logo": "/resource/Equipe_Indy_Abel.png",
-      "bandeiraSede": "/resource/Bandeira EUA.svg",
-      "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
-      "logoMotor": "/resource/Logo Chevrolet.svg"
-    },
-    "pilotosContratadosIDs": [
-      "Richard Chad 'RC' Enerson"
-    ]
+    ],
+    "pais": "EUA",
+    "logo": "Equipe_Indy_Dreyer.png",
+    "numeroTitulares": 2
   }
 ]

@@ -5,8 +5,13 @@
     "potencia": 10,
     "dirigibilidade": 10,
     "durabilidade": 9,
-    "preco": 5.0,
-    "arquivos": { "logo": "/resource/Logo Chevrolet.svg","bandeira": "/resource/Bandeira Estados Unidos.svg" }
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Chevrolet.svg",
+      "bandeira": "/resource/Bandeira Estados Unidos.svg"
+    },
+    "pais": "Estados Unidos",
+    "logo": "Logo Chevrolet.svg"
   },
   {
     "id": "Ford",
@@ -14,8 +19,13 @@
     "potencia": 10,
     "dirigibilidade": 9,
     "durabilidade": 10,
-    "preco": 5.0,
-    "arquivos": { "logo": "/resource/Logo Ford.svg","bandeira": "/resource/Bandeira Estados Unidos.svg" }
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Ford.svg",
+      "bandeira": "/resource/Bandeira Estados Unidos.svg"
+    },
+    "pais": "Estados Unidos",
+    "logo": "Logo Ford.svg"
   },
   {
     "id": "Toyota",
@@ -23,7 +33,12 @@
     "potencia": 9,
     "dirigibilidade": 10,
     "durabilidade": 10,
-    "preco": 5.0,
-    "arquivos": { "logo": "/resource/Logo Toyota.svg","bandeira": "/resource/Bandeira Japao.svg" }
+    "preco": 5,
+    "arquivos": {
+      "logo": "/resource/Logo Toyota.svg",
+      "bandeira": "/resource/Bandeira Japao.svg"
+    },
+    "pais": "Japao",
+    "logo": "Logo Toyota.svg"
   }
 ]
