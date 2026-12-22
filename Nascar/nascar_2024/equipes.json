@@ -2,6 +2,7 @@
   {
     "id": "hendrick",
     "nome": "Hendrick Motorsports",
+    "apelido": "Hendrick",
     "sede": "Charlotte, NC",
     "fundacao": 1984,
     "orcamento": 40.0,
@@ -9,7 +10,7 @@
     "reputacao": 98,
     "saldoFinanceiro": 40.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Hendrick.svg",
+      "logo": "/resource/NascarHendrick.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -24,6 +25,7 @@
   {
     "id": "jgr",
     "nome": "Joe Gibbs Racing",
+    "apelido": "Gibbs",
     "sede": "Huntersville, NC",
     "fundacao": 1992,
     "orcamento": 38.0,
@@ -31,7 +33,7 @@
     "reputacao": 95,
     "saldoFinanceiro": 38.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar JoeGibbs.svg",
+      "logo": "/resource/NascarJoeGibbs.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Japao.svg",
       "logoMotor": "/resource/Logo Toyota.svg"
@@ -46,6 +48,7 @@
   {
     "id": "penske_nascar",
     "nome": "Team Penske",
+    "apelido": "Penske",
     "sede": "Mooresville, NC",
     "fundacao": 1966,
     "orcamento": 35.0,
@@ -67,6 +70,7 @@
   {
     "id": "23xi",
     "nome": "23XI Racing",
+    "apelido": "23XI",
     "sede": "Mooresville, NC",
     "fundacao": 2020,
     "orcamento": 20.0,
@@ -74,7 +78,7 @@
     "reputacao": 85,
     "saldoFinanceiro": 20.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar 23XI.svg",
+      "logo": "/resource/Nascar23XI.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Japao.svg",
       "logoMotor": "/resource/Logo Toyota.svg"
@@ -87,6 +91,7 @@
   {
     "id": "trackhouse",
     "nome": "Trackhouse Racing",
+    "apelido": "Trackhouse",
     "sede": "Concord, NC",
     "fundacao": 2020,
     "orcamento": 22.0,
@@ -94,7 +99,7 @@
     "reputacao": 85,
     "saldoFinanceiro": 22.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Trackhouse.svg",
+      "logo": "/resource/NascarTrackhouse.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
        "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -108,6 +113,7 @@
   {
     "id": "rfk",
     "nome": "RFK Racing",
+    "apelido": "RFK",
     "sede": "Concord, NC",
     "fundacao": 1988,
     "orcamento": 25.0,
@@ -115,7 +121,7 @@
     "reputacao": 88,
     "saldoFinanceiro": 25.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar RFK.svg",
+      "logo": "/resource/NascarRFK.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Ford.svg"
@@ -128,6 +134,7 @@
   {
     "id": "rcr",
     "nome": "Richard Childress Racing",
+    "apelido": "RCR",
     "sede": "Welcome, NC",
     "fundacao": 1969,
     "orcamento": 28.0,
@@ -135,7 +142,7 @@
     "reputacao": 82,
     "saldoFinanceiro": 28.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar RCR.svg",
+      "logo": "/resource/NascarRCR.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -148,6 +155,7 @@
   {
     "id": "stewarthaas",
     "nome": "Stewart-Haas Racing",
+    "apelido": "Stewart-Haas",
     "sede": "Kannapolis, NC",
     "fundacao": 2002,
     "orcamento": 25.0,
@@ -155,7 +163,7 @@
     "reputacao": 75,
     "saldoFinanceiro": 25.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Stewart Haas.svg",
+      "logo": "/resource/NascarStewartHaas.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Ford.svg"
@@ -170,6 +178,7 @@
   {
     "id": "spire",
     "nome": "Spire Motorsports",
+    "apelido": "Spire",
     "sede": "Mooresville, NC",
     "fundacao": 2018,
     "orcamento": 15.0,
@@ -177,7 +186,7 @@
     "reputacao": 60,
     "saldoFinanceiro": 15.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Spire.svg",
+      "logo": "/resource/NascarSpire.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -191,6 +200,7 @@
   {
     "id": "frontrow",
     "nome": "Front Row Motorsports",
+    "apelido": "Front Row",
     "sede": "Mooresville, NC",
     "fundacao": 2004,
     "orcamento": 18.0,
@@ -198,7 +208,7 @@
     "reputacao": 70,
     "saldoFinanceiro": 18.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Front Row.svg",
+      "logo": "/resource/NascarFrontRow.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Ford.svg"
@@ -211,6 +221,7 @@
   {
     "id": "legacy",
     "nome": "Legacy Motor Club",
+    "apelido": "Legacy",
     "sede": "Statesville, NC",
     "fundacao": 2021,
     "orcamento": 20.0,
@@ -218,7 +229,7 @@
     "reputacao": 65,
     "saldoFinanceiro": 20.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Legacy.svg",
+      "logo": "/resource/NascarLegacy.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Japao.svg",
       "logoMotor": "/resource/Logo Toyota.svg"
@@ -232,6 +243,7 @@
   {
     "id": "jtg",
     "nome": "JTG Daugherty Racing",
+    "apelido": "JTG",
     "sede": "Harrisburg, NC",
     "fundacao": 1995,
     "orcamento": 12.0,
@@ -239,7 +251,7 @@
     "reputacao": 60,
     "saldoFinanceiro": 12.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar JTG.svg",
+      "logo": "/resource/NascarJTG.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -251,6 +263,7 @@
   {
     "id": "wood",
     "nome": "Wood Brothers Racing",
+    "apelido": "Wood Brothers",
     "sede": "Mooresville, NC",
     "fundacao": 1950,
     "orcamento": 15.0,
@@ -258,7 +271,7 @@
     "reputacao": 65,
     "saldoFinanceiro": 15.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Wood Brothers.svg",
+      "logo": "/resource/NascarWoodBrothers.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Ford.svg"
@@ -270,6 +283,7 @@
   {
     "id": "kaulig",
     "nome": "Kaulig Racing",
+    "apelido": "Kaulig",
     "sede": "Welcome, NC",
     "fundacao": 2016,
     "orcamento": 18.0,
@@ -277,7 +291,7 @@
     "reputacao": 60,
     "saldoFinanceiro": 18.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar Kaulig.svg",
+      "logo": "/resource/NascarKaulig.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Chevrolet.svg"
@@ -290,6 +304,7 @@
   {
     "id": "rickware",
     "nome": "Rick Ware Racing",
+    "apelido": "Rick Ware",
     "sede": "Concord, NC",
     "fundacao": 1998,
     "orcamento": 10.0,
@@ -297,7 +312,7 @@
     "reputacao": 50,
     "saldoFinanceiro": 10.0,
     "arquivos": {
-      "logo": "/resource/Equipe Nascar RickWare.svg",
+      "logo": "/resource/NascarRickWare.png",
       "bandeiraSede": "/resource/Bandeira Estados Unidos.svg",
       "bandeiraMotor": "/resource/Bandeira Estados Unidos.svg",
       "logoMotor": "/resource/Logo Ford.svg"

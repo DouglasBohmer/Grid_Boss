@@ -1,6 +1,7 @@
 [
   {
     "rodada": 1,
+    "idCircuito": "daytona",
     "nome": "Daytona",
     "etapa": "Daytona 500",
     "pais": "EUA",
@@ -442,6 +443,7 @@
   },
   {
     "rodada": 22,
+    "idCircuito": "ims",
     "nome": "Indianapolis",
     "etapa": "Brickyard 400",
     "pais": "EUA",
@@ -505,6 +507,7 @@
   },
   {
     "rodada": 25,
+    "idCircuito": "daytona",
     "nome": "Daytona",
     "etapa": "Coke Zero Sugar 400",
     "pais": "EUA",

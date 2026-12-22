@@ -64,6 +64,7 @@
   },
   {
     "rodada": 4,
+    "idCircuito": "ims-misto",
     "nome": "Indianapolis Motor Speedway",
     "etapa": "Sonsio Grand Prix",
     "pais": "EUA",
@@ -85,6 +86,7 @@
   },
   {
     "rodada": 5,
+    "idCircuito": "ims",
     "nome": "Indianapolis Motor Speedway",
     "etapa": "108th Running of the Indy 500",
     "pais": "EUA",

@@ -1,5 +1,7 @@
 {
   "info": {
+    "categoria": "NASCAR",
+    "logo": "/resource/Logo Nascar.svg",
     "nome": "NASCAR Cup Series 2024",
     "nomeCurto": "NASCAR",
     "temPlayoffs": true
@@ -11,10 +13,68 @@
     "maxReservas": 0
   },
   "economia": {
+    "equipesDeFabrica": [],
+    "descontoBienalPiloto": 0.05,
+    "multaTrocaMotor": 0.5,
     "tetoOrcamentario": 20000000.0,
     "multiplicadorSalarioBase": 1.5,
     "multiplicadorSalarioTeto": 2.0,
     "premioPorPonto": 15000.0
+  },
+  "escalaPilotos": 0.84,
+  "treino": {
+    "duracaoSegundos": 3600,
+    "precisao": [
+      { "minVoltas": 1, "valor": 40 },
+      { "minVoltas": 2, "valor": 60 },
+      { "minVoltas": 6, "valor": 75 },
+      { "minVoltas": 11, "valor": 90 }
+    ],
+    "erroTempo": 0.035,
+    "erroConsumo": 0.30
+  },
+  "estrategia": {
+    "ritmos": {
+      "POUPAR_PNEU": { "segundos": 0.52, "desgaste": 0.76, "consumo": 0.945, "risco": 0.35 },
+      "CONSERVADOR": { "segundos": 0.23, "desgaste": 0.88, "consumo": 0.92, "risco": 0.55 },
+      "NEUTRO": { "segundos": 0, "desgaste": 1, "consumo": 1, "risco": 1 },
+      "AGRESSIVO": { "segundos": -0.29, "desgaste": 1.18, "consumo": 1.03, "risco": 1.65 },
+      "ATAQUE_TOTAL": { "segundos": -0.54, "desgaste": 1.46, "consumo": 1.07, "risco": 2.7 }
+    },
+    "pneus": [
+      { "nome": "MÉDIO", "segundos": 0, "desgaste": 1 }
+    ],
+    "desgastePorKm": 0.375,
+    "reservaPneu": 16,
+    "limitePneu": 8,
+    "consumoKgKm": 0.29,
+    "reservaTanque": 0.035,
+    "segundosPorKg": 0.022,
+    "ritmoBaseSegundos": 90,
+    "perdaPneuGasto": 4.6,
+    "perdaPneuCritico": 5.2,
+    "classificacao": {
+      "ganhoPista": 0.35,
+      "margemCorte": 0.45,
+      "riscoErro": 0.044,
+      "perdaErro": 1.65
+    },
+    "disputa": {
+      "janelaSegundos": 1.4,
+      "intervaloMinimo": 0.07,
+      "perdaLargada": 1.3,
+      "riscoErro": 0.009,
+      "perdaErro": 2.3,
+      "voltasFinais": 6
+    },
+    "safetyCar": {
+      "chanceSaida": 0.3,
+      "fatorTempo": 1.4,
+      "fatorPit": 0.59,
+      "fatorConsumo": 0.45,
+      "fatorDesgaste": 0.28,
+      "reducaoIntervalo": 0.35
+    }
   },
   "corrida": {
     "reabastecimentoPermitido": true,

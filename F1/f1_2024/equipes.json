@@ -2,6 +2,7 @@
   {
     "id": "stake",
     "nome": "Stake Kick",
+    "apelido": "Stake",
     "sede": "Hinwil, Suíça",
     "fundacao": 2024,
     "orcamento": 50.0,
@@ -24,6 +25,7 @@
   {
     "id": "redbull",
     "nome": "Red Bull Racing",
+    "apelido": "Red Bull",
     "sede": "Milton Keynes, UK",
     "fundacao": 2005,
     "orcamento": 140.0,
@@ -46,6 +48,7 @@
   {
     "id": "alpine",
     "nome": "Alpine",
+    "apelido": "Alpine",
     "sede": "Enstone, UK",
     "fundacao": 2021,
     "orcamento": 95.0,
@@ -66,7 +69,8 @@
   },
   {
     "id": "ferrari",
-    "nome": "Ferrari",
+    "nome": "Scuderia Ferrari",
+    "apelido": "Ferrari",
     "sede": "Maranello, Itália",
     "fundacao": 1929,
     "orcamento": 138.0,
@@ -90,6 +94,7 @@
   {
     "id": "williams",
     "nome": "Williams",
+    "apelido": "Williams",
     "sede": "Grove, UK",
     "fundacao": 1977,
     "orcamento": 60.0,
@@ -110,6 +115,7 @@
   {
     "id": "racingbulls",
     "nome": "Racing Bulls",
+    "apelido": "Racing Bulls",
     "sede": "Faença, Itália",
     "fundacao": 2024,
     "orcamento": 55.0,
@@ -131,6 +137,7 @@
   {
     "id": "astonmartin",
     "nome": "Aston Martin",
+    "apelido": "Aston Martin",
     "sede": "Silverstone, UK",
     "fundacao": 2021,
     "orcamento": 110.0,
@@ -153,6 +160,7 @@
   {
     "id": "haas",
     "nome": "Haas",
+    "apelido": "Haas",
     "sede": "Kannapolis, EUA",
     "fundacao": 2016,
     "orcamento": 45.0,
@@ -175,6 +183,7 @@
   {
     "id": "mclaren",
     "nome": "McLaren",
+    "apelido": "McLaren",
     "sede": "Woking, UK",
     "fundacao": 1963,
     "orcamento": 120.0,
@@ -199,6 +208,7 @@
   {
     "id": "mercedes",
     "nome": "Mercedes",
+    "apelido": "Mercedes",
     "sede": "Brackley, UK",
     "fundacao": 1954,
     "orcamento": 135.0,
